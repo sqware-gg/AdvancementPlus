@@ -4,7 +4,7 @@
 
 **Join the SQWARE Discord: [discord.sqware.gg](https://discord.sqware.gg).**
 
-AdvancementPlus is a Paper advancement message plugin for Minecraft servers. It replaces vanilla advancement chat with configurable completion and progress messages for survival servers, SMPs, quest servers, events, and datapack-heavy worlds.
+AdvancementPlus is a Paper advancement message plugin for Minecraft servers. It shows configurable completion and progress messages for survival servers, SMPs, quest servers, events, and datapack-heavy worlds while suppressing duplicate vanilla advancement chat.
 
 Use it when you want custom advancement messages, MiniMessage formatting, hover text, progress bars, and broadcast control without editing datapacks or relying on NMS.
 
@@ -21,7 +21,7 @@ Use it when you want custom advancement messages, MiniMessage formatting, hover 
 
 ## Requirements
 
-- Paper `26.1.2+`
+- Paper `26.2+`
 - Java `25+`
 - Maven wrapper included
 - No NMS

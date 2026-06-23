@@ -1,7 +1,7 @@
 name: AdvancementPlus
 version: 0.1.0
 main: dev.advancementplus.AdvancementPlusPlugin
-api-version: '26.1.2'
+api-version: '26.2'
 author: SQWARE / Conflict
 website: https://sqware.gg
 description: Custom advancement progress and completion chat messages for Paper.
